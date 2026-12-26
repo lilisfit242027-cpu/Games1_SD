@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ekspedisi Pulau Angka</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0d2b4a;color:#1d2f4f;font:600 18px 'Baloo 2',sans-serif;text-align:center}
+main{max-width:760px;margin:auto;padding:12px}h1{color:#ffd45c;margin:0}#top{color:#cfeaff}
+svg{display:block;width:100%;border-radius:20px 20px 0 0}
+#box{background:#fff6df;border-radius:0 0 20px 20px;padding:10px 16px 16px;min-height:210px}
+#who{font-weight:800;color:#c2571a;margin:0}
+button,input{font:inherit;font-weight:800;font-size:20px;border-radius:14px;border:0;padding:8px 20px;margin:5px}
+button{background:#ff8a3d;color:#fff;box-shadow:0 4px 0 #b9541a;cursor:pointer}button:disabled{opacity:.35}
+input{width:140px;border:3px solid #1d2f4f;text-align:center}
+#badan{transform-origin:0 262px}#mk,#elang{transform-box:fill-box;transform-origin:center}#obs text,#obs rect{transform-box:fill-box;transform-origin:center}.leg{transform-box:fill-box;transform-origin:top}
+.leg{transform-origin:50% 0}.walk .leg{animation:k .34s ease-in-out infinite alternate}.walk .leg+.leg{animation-delay:-.34s}.walk #gambar{animation:bob .17s ease-in-out infinite alternate}@keyframes bob{to{transform:translateY(-4px)}}.walk .tgn{animation:ayun .34s ease-in-out infinite alternate}.tgn{transform-origin:4px 196px}@keyframes ayun{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}.mata{animation:kedip 3.5s infinite;transform-box:fill-box;transform-origin:center}@keyframes kedip{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+@keyframes k{from{transform:rotate(32deg)}to{transform:rotate(-32deg)}}
+.f{animation:f 1s infinite alternate}@keyframes f{to{transform:translateY(-9px)}}
+.g{animation:g 4s ease-in-out infinite alternate}@keyframes g{to{transform:translateX(-45px)}}
+</style></head><body><main>
+<h1>Ekspedisi Pulau Angka</h1><div id="top"></div><button id="mute">🔊 Suara: hidup</button> <label style="color:#fff">Volume <input id="vol" type="range" min="0" max="10" step="0.5" value="6" style="vertical-align:middle;border:0"></label>
+<svg viewBox="0 0 640 320" role="img" aria-label="Adegan petualangan">
+<defs><radialGradient id="kulit" cx=".6" cy=".35" r=".8"><stop stop-color="#ffd9ad"/><stop offset="1" stop-color="#e0996a"/></radialGradient><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop id="s1" offset="0"/><stop id="s2" offset="1"/></linearGradient>
+<linearGradient id="laut" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4fc3e8"/><stop offset="1" stop-color="#08486e"/></linearGradient>
+<linearGradient id="bukit" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6fb58a"/><stop offset="1" stop-color="#1f5560"/></linearGradient>
+<filter id="vol" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feSpecularLighting in="b" surfaceScale="4" specularConstant=".5" specularExponent="14" result="c"><feDistantLight azimuth="315" elevation="45"/></feSpecularLighting><feComposite in="c" in2="SourceAlpha" operator="in" result="c"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="c"/></feMerge><feDropShadow dx="3" dy="4" stdDeviation="3" flood-opacity=".35"/></filter>
+<filter id="pasir"><feTurbulence baseFrequency=".8" numOctaves="2"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .35 0"/><feComposite in2="SourceGraphic" operator="in"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode/></feMerge></filter></defs>
+<rect width="640" height="320" fill="url(#sg)"/>
+<circle cx="555" cy="60" r="48" fill="#fff3a8" opacity=".35"/><circle cx="555" cy="60" r="30" fill="#ffe27a"/>
+<g class="g" fill="#fff" opacity=".85"><path d="M90 70a22 22 0 0 1 40-8a18 18 0 0 1 30 18H80a14 14 0 0 1 10-10zM390 45a18 18 0 0 1 34-5a15 15 0 0 1 22 16h-64z"/></g>
+<path d="M0 230Q120 80 250 230T490 205T640 190V320H0Z" fill="url(#bukit)"/>
+<path class="g" d="M0 232q40-16 80 0t80 0t80 0t80 0t80 0t80 0t80 0t80 0t80 0V320H0Z" fill="url(#laut)"/>
+<g stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".55" class="g"><path d="M150 250h30M235 242h18M310 252h40M470 240h26M545 250h34M620 244h25"/></g>
+<g transform="translate(300 205)" opacity=".85"><path d="M-55 25Q0-25 60 25z" fill="#2c6e5a"/><path d="M5 2q6-20 0-34" stroke="#5b4030" stroke-width="4" fill="none"/><path d="M5-32q-18-9-26 6q13-9 26-6q12-18 27-2q-15-6-27 2" fill="#2f9e55"/></g>
+<path filter="url(#pasir)" id="land" d="M0 258Q160 244 330 260H640V320H0Z"/>
+<g transform="translate(45 262)"><path d="M0 0Q22-70 6-135" stroke="#8a5a2b" stroke-width="13" fill="none"/><path d="M6-135q-55-25-70 20q35-25 70-20q-25-45-60-30q40-2 60 30q10-50 55-35q-35 5-55 35q45-20 62 20q-25-25-62-20" fill="#2f9e55"/></g>
+<g fill="#2f7d45"><path d="M95 275q4-30 14-8q6-34 14-2q12-22 10 10zM600 300q2-36 16-10q8-30 14 0q14-18 10 16z"/></g><g fill="#c9a06a"><ellipse cx="170" cy="292" rx="12" ry="6"/><ellipse cx="335" cy="303" rx="8" ry="4"/><ellipse cx="540" cy="286" rx="10" ry="5"/></g>
+<g id="latar"></g>
+<g id="obs" filter="url(#vol)"></g>
+<g id="hero"><ellipse cy="264" rx="34" ry="6" opacity=".3"/><g id="badan" filter="url(#vol)"><g id="gambar"></g>
+<g id="peta"><path d="M28 190l26-6v26l-26 6z" fill="#fff0c2" stroke="#8a5a2b" stroke-width="2"/><path d="M34 196l14 10m0-10l-14 10" stroke="#d33" stroke-width="3"/></g>
+</g><g id="koko"><g class="f"><g id="nuri"><path d="M-70 158l-24 30 14-4-2 12 22-32z" fill="#1c8743"/><ellipse cx="-60" cy="148" rx="18" ry="22" fill="#35c463"/><ellipse cx="-55" cy="154" rx="9" ry="13" fill="#b7ec7a"/><path d="M-72 138q-26 4-20 30q8-4 8-10q6 2 14-6z" fill="#229a4a"/><circle cx="-55" cy="125" r="17" fill="#35c463"/><circle cx="-51" cy="121" r="6" fill="#fff"/><circle cx="-49" cy="122" r="3.5"/><path d="M-43 121q18 2 8 22q-3-10-12-10z" fill="#ffa61f"/><path d="M-72 118q16-20 34-3z" fill="#d8362f"/><path d="M-66 170v7m10-7v7" stroke="#ffa61f" stroke-width="4"/></g></g></g></g>
+<g id="fx" font-size="42" text-anchor="middle" font-weight="800"></g>
+</svg>
+<div id="box"><p id="who"></p><p id="story"></p><div id="act"></div><p id="fb" aria-live="polite"></p></div>
+</main>
+<script>
+const $=i=>document.getElementById(i);
+const tidur=ms=>new Promise(r=>setTimeout(r,ms));
+const gerak=(id,kf,ms,o={})=>$(id).animate(kf,{duration:ms,fill:'forwards',easing:'ease-in-out',...o}).finished;
+const T=(x,y=0,r=0)=>({transform:`translate(${x}px,${y}px) rotate(${r}deg)`});
+const emo=(e,x,y,s=60,id='')=>`<text id="${id}" x="${x}" y="${y}" font-size="${s}" text-anchor="middle">${e}</text>`;
+let heroX=200,nama='Raka',i=0,bintang=0,salah=0;
+function taruh(x){heroX=x;$('hero').getAnimations().forEach(a=>a.cancel());gerak('hero',[T(x),T(x)],1)}
+async function jalan(x,ms=1700){$('hero').classList.add('walk');await gerak('hero',[T(heroX),T(x)],ms,{easing:'cubic-bezier(.35,.1,.65,.9)'});heroX=x;$('hero').classList.remove('walk')}
+async function seru(t,x,y){suasana='tegang';sfx.kaget();$('fx').innerHTML=`<text x="${x}" y="${y}" fill="#d6261f" stroke="#fff" stroke-width="5" paint-order="stroke">${t}</text>`;await tidur(900);$('fx').innerHTML=''}
+const sk=(y,x,v)=>({transform:`translate(0px,${y}px) scale(${x},${v})`});
+const lompat=(n=1)=>gerak('badan',[sk(0,1,1),{...sk(0,1.15,.84),offset:.18},{...sk(-30,.9,1.12),offset:.38},{...sk(-48,1,1),offset:.55},{...sk(-8,.94,1.08),offset:.76},{...sk(0,1.18,.82),offset:.86},sk(0,1,1)],720,{iterations:n});
+const warna={badai:['#242c4a','#6d7698','#b99a63'],pagi:['#5cc4ff','#e6f7ff','#f0d28c'],hutan:['#8fd3c0','#e9f8c9','#4f8a3c'],gua:['#4b3f73','#b7a6cf','#66554a'],senja:['#7b4a93','#ffb36b','#a8783f']};
+function scene(t,isi){suasana=t==='badai'?'tegang':'ceria';const w=warna[t];$('s1').setAttribute('stop-color',w[0]);$('s2').setAttribute('stop-color',w[1]);$('land').setAttribute('fill',w[2]);
+ ['badan','peta','koko','obs'].forEach(k=>$(k).getAnimations().forEach(a=>a.cancel()));$('obs').innerHTML=isi;$('latar').innerHTML=t==='badai'?LATAR.badai:isi===sungai?LATAR.rawa:isi===monyet?LATAR.hutan:isi===gua?LATAR.gua:isi===elang?LATAR.tebing:isi===peti?LATAR.puncak:'';$('koko').style.visibility=adaKoko?'':'hidden';$('fx').innerHTML=''}
+let ac,induk,hidup=true,n8=0;
+function nada(f,d=.3,v=.05,tipe='triangle',t=0){if(!ac||!hidup)return;const o=ac.createOscillator(),g=ac.createGain(),m=ac.currentTime+t;o.type=tipe;o.frequency.value=f;g.gain.setValueAtTime(v,m);g.gain.exponentialRampToValueAtTime(.001,m+d);o.connect(g).connect(induk);o.start(m);o.stop(m+d)}
+function musik(){if(ac)return ac.resume();const C=window.AudioContext||window.webkitAudioContext;if(!C)return;ac=new C();ac.resume();induk=ac.createGain();induk.gain.value=$('vol').value;const kom=ac.createDynamicsCompressor();induk.connect(kom).connect(ac.destination);
+ setInterval(()=>{if(!hidup)return;const m=M[suasana];if(tik++%m.tiap)return;const f=m.nada[n8%m.nada.length];nada(f,m.lama,m.vol,m.tipe);if(n8%4==0)nada(m.bas,m.lama*2,.07,'sine');n8++},110)}
+let suasana='ceria',tik=0;
+const M={ceria:{tiap:3,lama:.4,vol:.04,tipe:'triangle',bas:131,nada:[262,330,392,440,392,330,294,330]},
+tegang:{tiap:2,lama:.18,vol:.045,tipe:'sawtooth',bas:55,nada:[110,117,110,117,110,131,123,117]},
+mikir:{tiap:6,lama:.7,vol:.03,tipe:'sine',bas:147,nada:[440,523,587,523,440,392]},
+menang:{tiap:2,lama:.3,vol:.05,tipe:'square',bas:131,nada:[523,659,784,659,880,784,1047,784]}};
+const sfx={benar:()=>[523,659,784,1047].forEach((f,k)=>nada(f,.3,.12,'triangle',k*.11)),salah:()=>nada(150,.35,.1,'sawtooth'),kaget:()=>[500,300,160].forEach((f,k)=>nada(f,.2,.1,'square',k*.09))};
+$('vol').oninput=()=>{musik();induk.gain.value=$('vol').value};
+$('mute').onclick=()=>{hidup=!hidup;if(ac)hidup?ac.resume():ac.suspend();$('mute').textContent=hidup?'🔊 Suara: hidup':'🔇 Suara: mati'};
+function bicara(who,t){$('who').textContent=who;$('story').innerHTML=t;$('act').innerHTML='';$('fb').textContent=''}
+function tombol(t,fn){const b=document.createElement('button');b.textContent=t;b.onclick=()=>{musik();fn(b)};$('act').append(b)}
+
+const jembatan=`<path d="M350 252H500V320H350Z" fill="#175a80"/><path d="M350 250Q425 215 500 250" stroke="#8a5a2b" stroke-width="4" fill="none"/>`+[0,1,2,3,4].map(k=>`<rect id="p${k}" x="${352+k*30}" y="255" width="26" height="12" rx="3" fill="#a86b2d"/>`).join('');
+const monyet=`<g id="mk"><g transform="translate(528 170) scale(1.75)"><path d="M26 34q52 8 32-42" fill="none" stroke="#7a4a25" stroke-width="9"/><ellipse cy="24" rx="27" ry="31" fill="#8b572c"/><ellipse cy="30" rx="15" ry="19" fill="#d9a878"/><circle cx="-30" cy="-26" r="12" fill="#8b572c"/><circle cx="30" cy="-26" r="12" fill="#8b572c"/><circle cy="-24" r="29" fill="#8b572c"/><ellipse cy="-17" rx="21" ry="20" fill="#f1c99b"/><circle cx="-8" cy="-23" r="4"/><circle cx="8" cy="-23" r="4"/><path d="M-10-8q10 9 20 0" fill="none" stroke="#000" stroke-width="3"/><g id="curi" opacity="0"><path d="M-48 10l26-6v26l-26 6z" fill="#fff0c2" stroke="#8a5a2b" stroke-width="2"/></g></g></g>`+emo('🍌',590,272,34)+emo('🌴',610,215,110);
+const gua=`<path d="M390 264q5-190 125-190t125 190z" fill="#4d425c"/><path d="M465 264v-65q50-75 105 0v65z" fill="#160f20"/>${emo('👀',518,225,34)}<g id="pintu"><path d="M465 264v-65q50-75 105 0v65z" fill="#8d7b66" stroke="#514334" stroke-width="5"/>${emo('🔒',518,238,40)}</g>`+emo('🪨',410,0,40,'batu');
+const peti=`<g id="peti"><rect x="440" y="215" width="100" height="50" rx="6" fill="#9a5b22"/><g id="tutup"><rect x="438" y="194" width="104" height="26" rx="13" fill="#c47a2c"/></g><rect x="482" y="210" width="16" height="22" fill="#ffd45c"/></g>`;
+
+const sungai=`<path d="M350 255H520V320H350Z" fill="url(#laut)"/><g id="buaya" style="transform:translate(0,90px)"><path d="M375 262q20-28 75-22q40-18 60 8l35 20H430z" fill="#3f7d32"/><path d="M375 262h70l-8 12h-55z" fill="#2c5a24"/><path d="M380 263l6 9 6-9 7 9 7-9 7 9 7-9 7 9 6-9" fill="#fff"/><circle cx="450" cy="236" r="9" fill="#ffe27a"/><circle cx="448" cy="236" r="3"/><path d="M470 232l8-10 8 12 9-9 6 12" fill="#2c5a24"/></g>`;
+const elang=`<path d="M520 320L545 170l40-30 55 40v140z" fill="#7d6857"/><g id="elang"><g transform="translate(565 110)"><path d="M0 0Q-45-55-95-30q35 5 40 30q25-10 55 12q30-22 55-12q5-25 40-30q-50-25-95 30z" fill="#5a3b24"/><ellipse cy="12" rx="17" ry="24" fill="#6e4a2e"/><circle cy="-10" r="14" fill="#f5f0e6"/><path d="M-12-10l-14 6 14 6z" fill="#ffb01f"/><circle cx="-5" cy="-13" r="3"/><ellipse id="sandera" cy="52" rx="13" ry="17" fill="#2fb55c" opacity="0"/></g></g>`;
+const isiLatar=(a,b)=>`<rect width="640" height="320" fill="${a}"/>`+b;
+const ulang=(n,f)=>Array.from({length:n},(_,k)=>f(k)).join('');
+const LATAR={
+badai:isiLatar('#1f2744',`<g fill="#4a5375">${ulang(6,k=>`<ellipse cx="${k*125}" cy="${40+k%2*22}" rx="90" ry="34"/>`)}</g><path d="M0 215q80-60 160 0t160 0t160 0t160 0V320H0Z" fill="#163a5c"/><path d="M0 262q80-30 160 0t160 0t160 0t160 0V320H0Z" fill="#0d2741"/><path stroke="#9fc4e8" opacity=".5" d="${ulang(45,k=>`M${k*47%650} ${k*71%230}l-7 20`)}"/>`),
+rawa:isiLatar('#a9c9a4',`<g fill="#6f9a74">${ulang(8,k=>`<circle cx="${k*92}" cy="${150+k%3*18}" r="62"/>`)}</g><rect y="190" width="640" height="130" fill="#4f7f6a"/>`+ulang(5,k=>`<path d="M${40+k*140} 60v150m0-30l-26 55m26-55l26 55" stroke="#4a3b2a" stroke-width="9" fill="none"/>`)+`<path d="M0 255q160-14 330 6h310v59H0Z" fill="#6b5a35"/>`+ulang(9,k=>`<ellipse cx="${30+k*75}" cy="${225+k%3*10}" rx="17" ry="5" fill="#7fbf4d"/>`)),
+hutan:isiLatar('#1f5c3a',ulang(9,k=>`<rect x="${k*78-5}" width="${16+k%3*9}" height="270" fill="#4a3322" opacity=".8"/>`)+`<g fill="#2e7d42">${ulang(11,k=>`<circle cx="${k*66}" cy="${k%3*18}" r="58"/>`)}</g><g stroke="#8bc34a" stroke-width="4" fill="none">${ulang(6,k=>`<path d="M${60+k*110} 30q30 70 0 ${90+k%2*40}"/>`)}</g><path d="M0 258q200-16 640 2v60H0Z" fill="#3f6b2a"/>`),
+gua:isiLatar('#2a2140',`<path fill="#473863" d="M0 0H640V60${ulang(10,k=>`L${610-k*64} ${k%2?70:150-k%3*25}L${580-k*64} 45`)}L0 60Z"/><path d="M0 262q150-30 320 0t320-8v66H0Z" fill="#54465f"/>`+ulang(7,k=>`<path d="M${30+k*100} ${190+k%3*22}l9-20 9 20-9 9z" fill="${k%2?'#6ff2ff':'#ff8ee0'}"/>`)),
+tebing:isiLatar('#f2915f',`<circle cx="160" cy="130" r="50" fill="#ffe08a"/><path d="M0 250L110 110l90 110 100-160 130 180 90-100 120 140v40H0Z" fill="#8a5a78"/><path d="M0 270L90 190l110 80 120-70 90 60v60H0Z" fill="#5f3f5c"/><path d="M0 258H640v62H0Z" fill="#8a6a52"/><path d="M0 262H640" stroke="#b99372" stroke-width="7"/>`),
+puncak:isiLatar('#3b2d6b',ulang(30,k=>`<circle cx="${k*97%640}" cy="${k*53%170}" r="${1+k%3*.6}" fill="#fff"/>`)+`<circle cx="120" cy="220" r="70" fill="#ff9d57"/><path d="M0 225H640v95H0Z" fill="#24527a"/><path d="M110 320q260-130 530-40v40Z" fill="#7a5a36"/><path d="M0 262q320-20 640 0v58H0Z" fill="#8f6c40"/>`)};
+const S=[
+{t:'pagi',o:jembatan,n:'Pantai Gerbang',x:365,p:[300,100,500,200,400],h:'Mulai dari 100, lalu tambah 100.',
+ c:'Jembatannya rusak! Koko: "Pasang papan dengan tambah 100, dari yang terkecil!"',
+ async aksi(){[0,1,2,3,4].forEach(k=>$('p'+k).style.opacity=k?0:1);await jalan(365);bicara('Narator','KRAK! Papan yang diinjak patah!');
+  gerak('p0',[T(0),T(0,80,70)],800);seru('KRAK!',420,200);
+  await gerak('badan',[T(0),T(0,6,18),T(0,4,-8),T(0,14,30),T(0,0,12),T(0,10,26)],1500);
+  bicara('Koko','Awas jatuh! Mundur!');await gerak('badan',[T(0,10,26),T(-30,-40,-10),T(-45,0)],600);$('badan').getAnimations().forEach(a=>a.cancel());taruh(320)},
+ async lewat(){await jalan(560,2400)}},
+{t:'pagi',o:sungai,n:'Sungai Buaya',x:300,j:'365',h:'Jumlahkan ratusan, puluhan, lalu satuan.',
+ c:'Buaya: "Boleh lewat kalau tahu: 125 ikan + 240 ikan = ?"',
+ async aksi(){await jalan(300);bicara('Narator','Air bergolak. Seekor buaya muncul!');await gerak('buaya',[T(0,90),T(-40,0)],900);seru('CHOMP!',390,190);await gerak('badan',[T(0),T(-50,-50,-25),T(-40,0)],700)},
+ async lewat(){await gerak('buaya',[T(-40,0),T(0,100)],900);await gerak('badan',[T(-40),T(0)],300);await jalan(390,600);await lompat();await jalan(720)}},
+{t:'hutan',o:monyet,n:'Hutan Kera',x:300,j:'4',h:'6 × berapa = 24?',
+ c:'Raja Kera: "Petamu kukembalikan kalau bisa bagi 24 pisang rata untuk 6 keraku. Satu kera dapat berapa?"',
+ async aksi(){await jalan(300);bicara('Narator',`Srek... srek... ada yang melompat ke arah ${nama}!`);
+  await gerak('mk',[T(0),T(-90,-80,-15),T(-135,0)],800);$('peta').style.opacity=0;$('curi').setAttribute('opacity',1);seru('HAP!',350,140);
+  await gerak('badan',[T(0),T(-18,-25,-15),T(-10)],500);await gerak('mk',[T(-135,0),T(-70,-70,15),T(0)],900);await seru('Petaku!',300,125)},
+ async lewat(){await gerak('mk',[T(0),T(-60,-50),T(0)],600);$('curi').setAttribute('opacity',0);$('peta').style.opacity=1;await lompat(2);await jalan(720)}},
+{t:'gua',o:gua,n:'Gua Berbisik',x:310,j:'749',h:'Jumlahkan dari satuan dulu.',
+ c:'Gua berbisik: "Buka gemboknya!"<br>Kodenya: 325 + 424 = ?',
+ async aksi(){await jalan(310);bicara('Narator','Tanah bergetar! Batu besar jatuh!');
+  gerak('batu',[T(0),T(0,262,200)],700,{easing:'ease-in'});await tidur(400);seru('BRUK!',420,190);
+  await gerak('badan',[T(0),T(-45,-45,-20),T(-35,0,-8),T(0)],900);
+  await gerak('koko',[T(0),T(20,25),T(8,18)],500)},
+ async lewat(){await gerak('pintu',[T(0),T(0,-150)],1200);await jalan(515,1800);await gerak('hero',[{opacity:1},{opacity:0}],500)}},
+{t:'senja',o:elang,n:'Tebing Elang',x:300,j:'750',h:'Setiap angka ditambah 150.',
+ c:'Elang: "Koko kulepas kalau kamu lanjutkan polanya: 150, 300, 450, 600, ...?"',
+ async aksi(){await jalan(300);bicara('Narator','Bayangan besar menyambar dari langit!');await gerak('elang',[T(0),T(-280,100,-15)],800);seru('KWAAAK!',270,120);$('koko').style.visibility='hidden';$('sandera').setAttribute('opacity',1);await gerak('elang',[T(-280,100,-15),T(0)],1100)},
+ async lewat(){await gerak('elang',[T(0),T(-230,70)],800);$('sandera').setAttribute('opacity',0);$('koko').style.visibility='';await gerak('elang',[T(-230,70),T(200,-200)],900);await lompat(2);await jalan(720)}}];
+
+async function pos(){const s=S[i];salah=0;scene(s.t,s.o);taruh(-60);$('peta').style.opacity=1;
+ $('top').textContent=`Pos ${i+1}/5: ${s.n} | ⭐ ${bintang}`;bicara('',`${nama} dan Koko berjalan...`);
+ await s.aksi();suasana='mikir';bicara(s.n,s.c);soal(s)}
+function soal(s){const keliru=()=>{salah++;sfx.salah();$('fb').textContent='Koko: Ups! '+s.h;gerak('badan',[T(0),T(-8),T(8),T(-8),T(0)],400)};
+ if(s.p){const u=[...s.p].sort((a,b)=>a-b);let n=0;
+  s.p.forEach(v=>tombol('🪵 '+v,b=>{if(v!==u[n])return keliru();b.disabled=true;const e=$('p'+n);e.getAnimations().forEach(a=>a.cancel());e.style.opacity=1;gerak('p'+n,[T(0,-90),T(0)],400);$('fb').textContent='Terpasang: '+u.slice(0,++n).join(', ');if(n===u.length)benar(s)}))}
+ else{const x=document.createElement('input');x.inputMode='numeric';x.setAttribute('aria-label','Jawaban');$('act').append(x);
+  let selesai=false;const cek=()=>{if(selesai)return;if(x.value.trim()!==s.j)return keliru();selesai=true;benar(s)};x.onkeydown=e=>{if(e.key==='Enter')cek()};tombol('Jawab',cek)}}
+async function benar(s){const d=Math.max(1,3-salah);bintang+=d;sfx.benar();suasana='ceria';await tidur(500);bicara('Koko',`Hore! Berhasil! ${'⭐'.repeat(d)}`);
+ await s.lewat();++i<S.length?pos():tamat()}
+async function tamat(){scene('senja',peti);suasana='tegang';taruh(-60);$('top').textContent='Puncak Pulau';bicara('Narator','Matahari hampir tenggelam. Lari!');
+ await jalan(370,1300);await gerak('peti',[T(0),T(-6),T(6),T(-6),T(0)],500,{iterations:2});
+ await gerak('tutup',[T(0),T(0,-38,0)],600);$('fx').innerHTML=emo('✨',450,170,40)+emo('💎',490,150,50)+emo('🪙',535,180,40);lompat(4);
+ suasana='menang';bicara('Surat terakhir Kapten',`"Selamat, ${nama}! Harta terbesar adalah otak yang tidak menyerah."<br>Skor: ${bintang}/15 ⭐`);tombol('Main lagi',awal)}
+
+const kaki=(c,b)=>[-15,3].map(x=>`<g class="leg"><rect x="${x}" y="230" width="12" height="26" rx="5" fill="${c}"/><rect x="${x-1}" y="252" width="17" height="10" rx="5" fill="${b}"/></g>`).join('');
+const lengan=(c,t)=>`<g class="tgn"><path d="M4 198q18 22 30 8" stroke="${c}" stroke-width="10" stroke-linecap="round" fill="none"/><circle cx="33" cy="207" r="6" fill="${t}"/></g>`;
+const mata=(a,b,y,r=7)=>`<g class="mata"><circle cx="${a}" cy="${y}" r="${r}" fill="#fff"/><circle cx="${b}" cy="${y}" r="${r}" fill="#fff"/><circle cx="${a+2}" cy="${y}" r="${r*.6}" fill="#2b1a12"/><circle cx="${b+2}" cy="${y}" r="${r*.6}" fill="#2b1a12"/><circle cx="${a+4}" cy="${y-2}" r="2" fill="#fff"/><circle cx="${b+4}" cy="${y-2}" r="2" fill="#fff"/></g>`;
+const senyum=y=>`<path d="M2 ${y}q9 12 19 0z" fill="#8a2a22"/>`;
+const TOKOH=[
+['Bajak Laut',kaki('#3d3552','#2b1b12')+`<path d="M-22 188h44l8 48h-60z" fill="#14857a"/><path d="M-9 188h18v48H-9z" fill="#fff4dc"/><path d="M-9 200H9M-9 212H9M-9 224H9" stroke="#2c5f9e" stroke-width="5"/><circle cy="162" r="29" fill="url(#kulit)"/>${mata(3,19,160)}${senyum(176)}<path d="M-32 150q4-36 34-34q28 0 30 32q-32-12-64 2z" fill="#d8362f"/><path d="M-30 146l-20 6 16 6-10 12 20-14z" fill="#b92a26"/>`+lengan('#14857a','#eaa878')],
+['Penyihir',kaki('#3b2a63','#ffb01f')+`<path d="M-14 186h28l22 56h-72z" fill="#6c3fc4"/><circle cx="-10" cy="220" r="4" fill="#ffe27a"/><circle cx="12" cy="204" r="3" fill="#ffe27a"/><circle cy="164" r="26" fill="url(#kulit)"/><path d="M-26 150q-18 30-6 46l14-24z" fill="#ff8a3d"/>${mata(2,18,162)}${senyum(176)}<path d="M-44 147q44-14 88 0l-24-8-18-60-30 15 14 4-10 40z" fill="#4b2a8f"/><path d="M-20 134h40" stroke="#ffd45c" stroke-width="7"/>`+lengan('#6c3fc4','#eaa878')],
+['Robot Bip',kaki('#7d8a99','#445060')+`<rect x="-25" y="188" width="50" height="46" rx="8" fill="#b9c6d4"/><rect x="-14" y="198" width="28" height="18" rx="3" fill="#1d2f4f"/><path d="M-10 210l6-7 6 8 7-9" stroke="#4dffb0" stroke-width="3" fill="none"/><rect x="-32" y="132" width="64" height="52" rx="14" fill="#d5dee8"/><rect x="-24" y="142" width="52" height="32" rx="9" fill="#1d2f4f"/><g class="mata" fill="#4de1ff"><circle cx="-6" cy="157" r="7"/><circle cx="15" cy="157" r="7"/></g><path d="M0 132v-16" stroke="#445060" stroke-width="4"/><circle cy="113" r="6" fill="#ff5d5d"/>`+lengan('#7d8a99','#ffcc3d')],
+['Kucing Ranger',`<path d="M-18 226q-42 4-34-40" stroke="#f29b38" stroke-width="11" stroke-linecap="round" fill="none"/>`+kaki('#f29b38','#fff')+`<rect x="-21" y="186" width="42" height="50" rx="18" fill="#f29b38"/><path d="M-20 190l20 20 20-20z" fill="#2f8f5b"/><path d="M-30 150l-4-40 28 18zM30 150l4-40-28 18z" fill="#f29b38"/><circle cy="157" r="32" fill="#f29b38"/><ellipse cx="7" cy="170" rx="18" ry="13" fill="#fff"/>${mata(-4,19,151,8)}<path d="M4 163h8l-4 5z" fill="#d9486a"/><path d="M24 168l20-4M24 173l19 4M-9 168l-20-4M-9 173l-19 4" stroke="#5b3a1a" stroke-width="2"/>`+lengan('#f29b38','#fff')],
+['Astronot',kaki('#e8edf3','#e8543f')+`<rect x="-36" y="190" width="18" height="38" rx="6" fill="#8b98a8"/><rect x="-23" y="186" width="46" height="50" rx="16" fill="#f4f7fb"/><rect x="-10" y="202" width="20" height="14" rx="3" fill="#2a9fd0"/><circle cy="155" r="37" fill="#f4f7fb"/><circle cx="4" cy="157" r="27" fill="#24406b"/><circle cx="5" cy="160" r="22" fill="url(#kulit)"/>${mata(-2,14,157,6)}${senyum(168)}<path d="M-14 142q12-12 30-6" stroke="#fff" stroke-width="4" opacity=".7" fill="none"/>`+lengan('#f4f7fb','#e8543f')]];
+let pilih=0,adaKoko=false;
+function pakai(k){pilih=k;$('gambar').innerHTML=TOKOH[k][1];TOKOH.forEach((c,j)=>{const e=$('pv'+j);if(e)e.setAttribute('opacity',j===k?1:.45)})}
+const prolog=[
+['badai',emo('⛵',470,240,90,'o')+emo('⚡',300,100),'Narator',()=>'Malam itu badai besar. Kapal Kapten Bilang terombang-ambing...',()=>gerak('o',[T(0,0),T(30,14),T(-30,-8)],900,{iterations:Infinity,direction:'alternate'})],
+['pagi',emo('🍾',420,270,54,'o'),'Narator',()=>`Esok paginya, sebuah botol terdampar di depan ${nama}. Isinya peta dan surat!`,()=>{gerak('o',[T(220,0,0),T(0,0,-360)],1800);lompat(2)}],
+['pagi','','Surat Kapten Bilang',()=>'"Hartaku ada di puncak Pulau Angka. Hanya anak yang berani berpikir bisa membukanya."',()=>gerak('badan',[T(0),T(0,0,-8),T(0)],1000)],
+['pagi','','Koko si burung nuri',()=>`Kwaak! Aku Koko! Cepat, ${nama}! Saat matahari terbenam, air pasang menutup jalan!`,()=>gerak('koko',[T(-300,-120),T(40,-30),T(0)],1400)]];
+function cerita(k){const [t,o,w,teks,a]=prolog[k];if(k===3)adaKoko=true;scene(t,o);bicara(w,teks());a();tombol(k<3?'Lanjut':'Berangkat!',()=>k<3?cerita(k+1):pos())}
+function awal(){adaKoko=false;const n=document.createElement('input');n.maxLength=14;n.placeholder='Nama';
+ scene('pagi',TOKOH.map((c,k)=>`<g transform="translate(${115+k*105} 0)"><g id="pv${k}" style="cursor:pointer"><rect x="-48" y="75" width="96" height="195" fill="transparent"/>${c[1]}</g></g>`).join(''));
+ $('hero').style.visibility='hidden';$('top').textContent='';bicara('Pilih tokohmu','Ketuk salah satu, lalu tulis namanya.');
+ const tanda=k=>{musik();pakai(k);[...$('act').querySelectorAll('button')].slice(0,5).forEach((b,j)=>b.style.outline=j===k?'4px solid #1d2f4f':'')};
+ TOKOH.forEach((c,k)=>{tombol(c[0],()=>tanda(k));$('pv'+k).onclick=()=>tanda(k)});
+ $('act').append(document.createElement('br'),n);
+ tombol('Mulai cerita',()=>{nama=n.value.trim().replace(/[<>&]/g,'')||'Raka';i=0;bintang=0;$('hero').style.visibility='';taruh(220);cerita(0)});tanda(pilih)}
+awal();
+</script></body></html>
